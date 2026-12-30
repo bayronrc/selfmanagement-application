@@ -277,17 +277,17 @@ export function RipsUploadPage({ uploadEndpoint, resolution }: RipsUploadPagePro
                 setDragRips(false);
                 handleRipsFile(e.dataTransfer.files?.[0]);
               }}
-              className={`flex flex-col items-center justify-center gap-4 rounded-xl border-2 border-dashed p-8 text-center transition-all cursor-pointer ${dragActive
+              className={`flex flex-col items-center justify-center gap-4 rounded-xl border-2 border-dashed p-8 text-center transition-all cursor-pointer ${dragRips
                 ? "border-blue-400 bg-blue-50 dark:border-sky-400 dark:bg-blue-900/30"
                 : "border-blue-200 hover:border-blue-400 hover:bg-blue-50/60 dark:border-blue-800 dark:hover:border-sky-400 dark:hover:bg-blue-900/20"
                 }`}
             >
               <input
-                id={inputId}
+                id={ripsInputId}
                 type="file"
-                accept={RIPS_ACCEPTED_EXTENSIONS.join(",")}
+                accept=".json"
                 className="hidden"
-                onChange={(e) => handleFile(e.target.files?.[0])}
+                onChange={(e) => handleRipsFile(e.target.files?.[0])}
               />
               <div className="flex size-12 items-center justify-center rounded-full bg-gradient-to-br from-blue-500 to-indigo-600 text-white shadow-md shadow-blue-500/25">
                 <UploadCloudIcon className="size-6" />
