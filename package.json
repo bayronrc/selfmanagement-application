@@ -2,23 +2,22 @@
   "name": "selfmanagement-application",
   "version": "0.1.0",
   "private": true,
-  "description": "Sistema de gestión de salud de Proinsalud: pacientes, facturación, citas, historia clínica, órdenes y reportes.",
+  "description": "Next.js & TypeScript web frontend for a multi-tenant healthcare self-management platform",
   "keywords": [
-    "salud",
-    "medicina",
-    "facturacion",
-    "citas",
-    "historia-clinica",
-    "pacientes",
-    "ordenes-medicas",
-    "proinsalud"
+    "nextjs",
+    "typescript",
+    "react",
+    "tailwindcss",
+    "healthcare",
+    "self-management",
+    "fullstack"
   ],
-  "author": "Proinsalud",
+  "author": "Bayron Rosero",
   "license": "UNLICENSED",
-  "homepage": "http://192.168.14.85:3000",
+  "homepage": "https://github.com/bayronrc/selfmanagement-application",
   "repository": {
     "type": "git",
-    "url": "https://github.com/proinsalud/selfmanagement-application.git"
+    "url": "https://github.com/bayronrc/selfmanagement-application.git"
   },
   "scripts": {
     "dev": "next dev",
